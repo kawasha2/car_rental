@@ -1,0 +1,6 @@
+export {default as HomePage} from './home.tsx'
+export {default as CarsPage} from './cars.tsx'
+export {default as CarPage} from './car.tsx'
+export {default as BookingsPage} from './bookings.tsx'
+export {default as LoginPage} from './login.tsx'
+export {default as RegisterPage} from './register.tsx'
