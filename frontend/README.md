@@ -2,4 +2,4 @@
 
 > **Disclaimer:** This is a practice website and not a real one
 
-This Website Let's Users Rent Cars
+This is the Frontend of the Car Rental Website
