@@ -1,6 +1,7 @@
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Routes, Route } from 'react-router'
 import { RootLayout } from './layouts'
+import './index.css'
 import {
   HomePage,
   CarsPage,
